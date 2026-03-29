@@ -16,6 +16,9 @@
 - 💡 **Interactive** - ora loading effects + inquirer prompts
 - 📋 **Copy to Clipboard** - Auto-copy results
 
+## npm
+- https://www.npmjs.com/package/copilotbox
+
 ## Installation
 
 ```bash
