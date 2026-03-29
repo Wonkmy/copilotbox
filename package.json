@@ -1,0 +1,42 @@
+{
+  "name": "copilotbox",
+  "version": "1.0.1",
+  "description": "Frontend Toolbox - Essential CLI Tools for Web Developers",
+  "main": "src/cli.js",
+  "type": "module",
+  "bin": {
+    "copilotbox": "src/cli.js"
+  },
+  "files": [
+    "src/",
+    "LICENSE",
+    "README.md",
+    "README_EN.md",
+    "docs/"
+  ],
+  "scripts": {
+    "start": "copilotbox",
+    "dev": "node src/cli.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "cli",
+    "tool",
+    "frontend",
+    "developer-tools",
+    "converter",
+    "utils"
+  ],
+  "author": "wonkmy",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "clipboardy": "^5.3.1",
+    "commander": "^14.0.3",
+    "inquirer": "^13.3.2",
+    "ora": "^9.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

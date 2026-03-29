@@ -1,0 +1,22 @@
+# 开发文件
+node_modules/
+.DS_Store
+*.log
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 测试
+coverage/
+.nyc_output/
+
+# 其他
+*.md
+!README.md
+!README_EN.md
+docs/
+!docs/
