@@ -18,6 +18,8 @@
 
 ## npm
 - https://www.npmjs.com/package/copilotbox
+## Github
+- https://github.com/Wonkmy/copilotbox.git
 
 ## Installation
 

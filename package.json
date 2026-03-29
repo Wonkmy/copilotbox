@@ -1,6 +1,6 @@
 {
   "name": "copilotbox",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Frontend Toolbox - Essential CLI Tools for Web Developers",
   "main": "src/cli.js",
   "type": "module",
